@@ -1,0 +1,24 @@
+---
+title: "Lesson 04 – Dynamic Content Generation"
+params:
+  client_name: "Acme Corp"
+format:
+  html:
+    toc: true
+    theme: cosmo
+---
+
+```{r setup-04, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+data(mtcars)
+```
+
+This generic report was generated for `r params$client_name` on `r format(Sys.Date(), "%B %d, %Y")`.
+
+```{r}
+# Select top 3 cars for the report
+top_cars <- head(mtcars[order(-mtcars$mpg), ], 3)
+knitr::kable(top_cars, caption = "Top 3 Most Fuel-Efficient Cars")
+```
+
+The total number of cars analyzed in this dataset is `r nrow(mtcars)` units.

@@ -1,0 +1,32 @@
+---
+title: "Lesson 06 – Cache Mechanism & Performance Gains"
+format:
+  html:
+    toc: true
+---
+
+```{r setup-06, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+#| cache: true
+#| message: false
+
+message("Starting heavy computation...")
+# Simulating a heavy model training process
+Sys.sleep(3) 
+heavy_result <- rnorm(1000000)
+message("Computation finished! Result stored in cache.")
+
+```
+
+```{r}
+#| cache: false
+hist(heavy_result, main="Cached Data Histogram")
+
+```
+
+
+
+

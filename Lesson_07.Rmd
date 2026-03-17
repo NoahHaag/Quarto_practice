@@ -1,0 +1,27 @@
+---
+title: "Lesson 07 – Multiple Output Formats in One Source"
+format:
+  html: 
+    toc: true
+    code-fold: true
+  pdf: 
+    toc: false
+    keep-tex: true
+  docx: default
+---
+
+```{r setup-07, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+```{r}
+# A simple dataset output. In HTML it renders nicely, in PDF it becomes basic.
+summary(mtcars[,1:4])
+```
+
+```{r}
+# put into terminal
+# quarto render Lesson_07.Rmd --to docx
+# quarto render Lesson_07.Rmd --to pdf
+
+```

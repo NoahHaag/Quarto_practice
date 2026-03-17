@@ -1,0 +1,18 @@
+---
+title: "Lesson 09 – Automating Batch Rendering with R"
+params:
+  city_name: "Default City"
+format:
+  html:
+    toc: false
+---
+
+```{r setup-09, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+
+```{r}
+# Imagine a dataset divided by city name
+cat("Extracting localized metrics for", params$city_name, "...\n")
+```

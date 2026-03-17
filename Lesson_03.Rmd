@@ -1,0 +1,35 @@
+---
+title: "Lesson 03 – Chunk Options for Reproducibility"
+format:
+  html:
+    toc: true
+    theme: journal
+---
+
+```{r setup-03, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+```{r}
+#| echo: true
+#| warning: false
+#| message: false
+#| fig.show: "hold"
+#| fig.width: 4
+#| fig.height: 4
+
+library(ggplot2)
+# The warning about missing values is suppressed!
+ggplot(mtcars, aes(x=wt, y=mpg)) + geom_point()
+ggplot(mtcars, aes(x=hp, y=mpg)) + geom_smooth()
+
+```
+
+```{r}
+#| echo: true
+#| eval: false  # doesnt evaluate when the whole script is run
+
+Sys.sleep(25)
+print("This should not run!")
+
+```

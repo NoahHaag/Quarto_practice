@@ -1,0 +1,35 @@
+---
+title: "Lesson 05 – Conditional Sections & Logic"
+params:
+  include_appendix: true
+format:
+  html:
+    toc: true
+---
+
+```{r setup-05, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+```{r}
+#| eval: !expr params$include_appendix
+#| results: "asis"
+
+cat("### Technical Appendix\n")
+cat("This section is only visible because `include_appendix` is true.\n\n")
+cat("- Data source verified.\n- Confidence intervals calculated at 95%.\n")
+
+```
+
+```{r}
+#| results: "asis"
+today <- weekdays(Sys.Date())
+if (today %in% c("Saturday", "Sunday")) {
+  cat("**Weekend mode activated.** No data tasks today.")
+} else {
+ cat("**It's a working day!** Time to grind data.")
+}
+
+```
+
+

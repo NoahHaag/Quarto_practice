@@ -1,0 +1,31 @@
+---
+title: "Lesson 01 – Introduction to Quarto & Automated Reporting"
+author: |
+  Your Name |
+  Data Science Team
+date: "`r format(Sys.time(), '%Y-%m-%d')`"
+format:
+  html: 
+    toc: true
+    theme: flatly
+  pdf: default
+editor: visual
+---  
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+# library(quarto)
+# Load any example data needed for later lessons.
+data(mtcars)
+```
+
+```{r}
+# This code chunk demonstrates basic output.
+# Thanks to global opts, the code is hidden, but the plot is shown.
+plot(mtcars$mpg, mtcars$hp, main = "Horsepower vs. MPG", col = "blue", pch = 16)
+```
+```{r}
+# Calculate the mean of mtcars$hp
+mean_hp <- mean(mtcars$hp)
+mean_hp
+```

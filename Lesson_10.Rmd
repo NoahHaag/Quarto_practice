@@ -1,0 +1,18 @@
+---
+title: "Lesson 10 – Publishing & Version Control"
+format:
+  html:
+    toc: true
+    theme: simple
+---
+
+```{r setup-10, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+```{r}
+# Do not evaluate this directly, but this is the terminal command:
+# bash:
+# quarto publish gh-pages Lesson_10.Rmd
+
+```

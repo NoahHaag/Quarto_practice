@@ -1,0 +1,37 @@
+---
+title: "Lesson 02 – YAML Front-Matter Essentials"
+author: "Automated Reporting Learner"
+date: Sys.Date()
+params:
+  dataset_choice: "mtcars"
+  target_cyl: 4
+format:
+  html: 
+    toc: true
+    theme: darkly
+    embed-resources: true
+---
+
+```{r setup-02, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+data(mtcars)
+data(iris)
+```
+
+```{r}
+# Using the parameter defined in YAML
+cat("Filtering dataset for cylinders equal to:", params$target_cyl, "\n")
+subset_cars <- mtcars[mtcars$cyl == params$target_cyl, ]
+head(subset_cars)
+```
+
+```{r}
+# Print the summary of the filtered data
+summary(subset_cars)
+
+```
+
+
+
+
+
