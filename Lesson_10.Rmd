@@ -16,3 +16,6 @@ knitr::opts_chunk$set(echo = FALSE)
 # quarto publish gh-pages Lesson_10.Rmd
 
 ```
+
+
+
